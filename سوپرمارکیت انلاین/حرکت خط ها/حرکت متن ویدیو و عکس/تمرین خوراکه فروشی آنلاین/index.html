@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="fa">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale-1.0">
+<title>تمرین خوراکه فروشی آنلاین</title>
+<style>
+  body {
+    font-family: tahoma, sans-serif;
+    background-color:#fff8f0;
+    margin: 0;
+    padding: 0;
+     box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+  }
+  header {
+    background-color: #ff7f50;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    font-size: 24px;
+    font-weight: bold;
+     box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+  }
+  .container {
+    padding:20px;
+    max-width: 600px;
+    margin: auto;
+  }
+  .product {
+    background-color: #fff5e6;
+    border: 2px solid #ffb366;
+    border-radius: 10px;
+    padding: 15px;
+    margin-bottom: 20px;
+     box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+  }
+  .product img {
+    width: 100%;
+    border-radius: 10px;
+  }
+  .product h2 {
+    color: #ff6600;
+    margin-top: 10px;
+  }
+  .product p {
+    margin: 10px 0;
+  }
+  .order-form {
+    background-color: #fff5e6;
+    border: 2px solid #ffb366;
+    border-radius: 10px;
+    padding: 15px;
+     box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+  }
+  .order-form input, .order-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 5px 0;
+    border: 1px solid #ffb366;
+    border-radius: 5px;
+     
+  }
+  .order-form button {
+    background-color:#ff6600;
+    color: white;
+    border:none;
+    padding: 12px;
+    border-radius: 5px;
+    cursor:pointer;
+    font-size: 16px;
+    width: 100%;
+     box-shadow: 5 10px 30px rgba(0,0,0,0.8);
+  }
+  .order-form button:hover {
+    transform: scale(1.02);
+    transition: 0.3s;
+  }
+</style>
+</head>
+<bodY>
+<header>خوراکه فروشی آنلاین</header>
+
+<div class="container">
+  <div class="product">
+    <img src="https:///via.placeholder.com/600x400.png?text=میوه+تاره" alt="میوه تاره">
+    <h2>میوه تازه 🍎🍊</h2>
+    <p><strong>وزن:</strong>هر بسته ۵۰۰ کرم</p>
+    <p><strong>کیفیت:</strong>رسیده و تازه ، بدون آسیب</p>
+    <p><strong>قیمت:</strong>افغ / بسته ۵۰۰</p>
+    <p><strong>تحویل:</strong>امروز در محل شما</p>
+    <p><strong>تماس / واتس آپ</strong>0731658244</p>
+  </div>
+
+  <div class="order-form">
+    <h2>فرم سفارش</h2>
+      <form action="melto:youremail@example.com" method="post" enctype="text/plain">
+        <label for="name">نام شما:</label>
+        <input type="text" id="name" name="name" required>
+      
+      <label for="phone">شماره تماس</label>
+      <input type="tel" id="phone" name="phone" required>
+
+      <lable for="product">محصول مورد نظر و تعداد:</lable>
+      <textarea id="product" name="product" rows="4" required></textarea>
+  
+      <lable for="message">پیام / توضیح اضافی</lable>
+      <textarea id="message" name="message" rows="4"></textarea>
+
+      <button type="submit">ارسال سفارش</button>
+      </form>
+  </div>
+</div>
+
+</bodY>
+</html>

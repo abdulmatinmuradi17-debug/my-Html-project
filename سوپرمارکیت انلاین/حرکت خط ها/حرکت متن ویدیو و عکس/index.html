@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="fa">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>محرک خطوط</title>
+<style>
+ body {
+  background-color: #ffffff;
+  display: flex;
+  justify-content: center;
+ align-items: center;
+ height: 100vh;
+ margin: 0;
+ }
+
+ .line-container {
+  position: relative;
+  width: 88%;
+  height: 4px;
+  background: #333;
+  overflow: hidden;
+  border-radius: 2px;
+ }
+ .line {
+  position: absolute;
+  height: 100%;
+  width: 50%;
+  background: linear-gradient(90deg, #ff6600, #ffcc00);
+  animation: moveline 2s linear infinite;
+ }
+
+@keyframes moveline {
+  0% {
+    left: -50%;
+  }
+  100% {
+    left: 100%;
+  }
+}
+</style>
+</head>
+<body>
+<div class="line-container">
+  <div class="line"></div>
+</div>
+</body>
+</html>

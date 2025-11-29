@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>خط متحرک</title>
+<style>
+  body {
+    background-color: #111;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+  }
+
+  .line-container {
+    position: relative;
+    width: 80%;
+    height: 4px;
+    background: #333;
+    overflow: hidden;
+    border-radius: 2px;
+  }
+
+  .line {
+    position: absolute;
+    height: 100%;
+    width: 50%;
+    background: linear-gradient(90deg, #ff6600, #ffcc00);
+    animation: moveLine 2s linear infinite;
+  }
+
+  @keyframes moveLine {
+    0% {
+      left: -50%;
+    }
+    100% {
+      left: 100%;
+    }
+  }
+</style>
+</head>
+<body>
+  <div class="line-container">
+    <div class="line"></div>
+  </div>
+</body>
+</html>
